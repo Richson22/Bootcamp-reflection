@@ -1,7 +1,7 @@
 # My Bootcamp Journey & Career Readiness 
 
 ## About Me
-Hi! I'm Ifeanyichukwu Joshua, a Full Stack Developer who just completed 
+Hi! I'm Abachor Simon Okpe, a Full Stack Developer who just completed 
 the GoMyCode Bootcamp. This README shares my experience, skills gained, 
 and career readiness.
 
@@ -71,4 +71,4 @@ to any team I join!
 
 
 ## Connect With Me 
-- GitHub: [Ifeanyichukwu2277](https://github.com/Ifeanyichukwu2277)
+- GitHub: [Ifeanyichukwu2277](https://github.com/Richson22)
